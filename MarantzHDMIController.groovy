@@ -1,5 +1,5 @@
 metadata {
-    definition (name: "Marantz HDMI Controller", namespace: "custom", author: "You") {
+    definition (name: "Marantz HDMI Controller", namespace: "custom", author: "Eric Wang") {
         capability "Switch"
 
         command "setHDMI", [[name:"Output",type:"ENUM", description:"HDMI Output", constraints:["1","2","3"]]]
